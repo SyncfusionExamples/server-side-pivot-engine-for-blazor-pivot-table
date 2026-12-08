@@ -9,8 +9,8 @@
   <ItemGroup>
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly" Version="10.0.0" />
     <PackageReference Include="Microsoft.AspNetCore.Components.WebAssembly.DevServer" Version="10.0.0" PrivateAssets="all" />
-    <PackageReference Include="Syncfusion.Blazor.PivotTable" Version="35.2.12" />
-    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.12" />
+    <PackageReference Include="Syncfusion.Blazor.PivotTable" Version="35.2.17" />
+    <PackageReference Include="Syncfusion.Blazor.Themes" Version="35.2.17" />
   </ItemGroup>
 
 </Project>
